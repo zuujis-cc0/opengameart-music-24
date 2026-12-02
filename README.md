@@ -24,12 +24,6 @@ Every file is listed in [MANIFEST.tsv](MANIFEST.tsv) with its size and SHA-256. 
 | <b><a href="success-stinger">Success Stinger</a></b><br><sub>by SterlingRay · <a href="https://opengameart.org/content/success-stinger">source</a></sub> | <b><a href="summer-walk">Summer Walk</a></b><br><sub>by Tarush Singhal · <a href="https://opengameart.org/content/summer-walk">source</a></sub> | <b><a href="sunless">Sunless</a></b><br><sub>by Centurion_of_war · <a href="https://opengameart.org/content/sunless">source</a></sub> | <b><a href="sunny-city">Sunny City</a></b><br><sub>by MintoDog · <a href="https://opengameart.org/content/sunny-city">source</a></sub> |
 | <b><a href="sunrise-over-water">Sunrise Over Water</a></b><br><sub>by SterlingRay · <a href="https://opengameart.org/content/sunrise-over-water">source</a></sub> | <b><a href="super-santa-claus">Super Santa Claus</a></b><br><sub>by MintoDog · <a href="https://opengameart.org/content/super-santa-claus">source</a></sub> | <b><a href="super-synth-squadron">Super Synth Squadron</a></b><br><sub>by beardalaxy · <a href="https://opengameart.org/content/super-synth-squadron">source</a></sub> |  |
 
-### Not copied here
-
-These files are over GitHub's 100 MB limit; get them from OpenGameArt:
-
-- `shortcuts/shortcuts.wav` (102.1 MB), from [Shortcuts](https://opengameart.org/content/shortcuts)
-
 ---
 
 Kept up to date by this repository's own [update workflow](.github/workflows/update.yml), with code and plan from [cc0-mirror](https://github.com/zuujis-cc0/cc0-mirror). Something wrong? [Open an issue there](https://github.com/zuujis-cc0/cc0-mirror/issues/new) or use the [private report form](https://games.zuujis.com/report).
